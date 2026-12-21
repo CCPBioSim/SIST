@@ -44,7 +44,7 @@ sist-validate = "sist.schema_cli:main"
 testing = [
     "pytest>=9.0,<10.0",
     "pytest-cov>=7.0,<8.0",
-    "mypy>=2.4,<2.5",
+    "mypy>=2.5,<2.6",
 ]
 
 pre-commit = [
